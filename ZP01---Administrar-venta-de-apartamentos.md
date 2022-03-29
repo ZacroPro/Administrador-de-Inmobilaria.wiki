@@ -6,7 +6,7 @@
 | -----| ---- |
 | Autor | ZacroPro - 28/03/2022 |
 | Nombre | Administrar venta de apartamentos |
-| Descripción | Registrar la venta de un apartamento con los datos de nombre y numero de identificación del comprador, valor pagado y saldo (150 , 180 , 200 ) |
+| Descripción | Registrar la venta de un apartamento con los datos de nombre y numero de identificación del comprador, saldo y valor pagado ($150, $180, $200 ) |
 | Datos entrada| nombre completo, identificación , saldo , valor pagado |
 | Datos salida| N/A |
 | Actor | usuario |
