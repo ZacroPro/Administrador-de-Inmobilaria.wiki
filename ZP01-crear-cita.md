@@ -4,16 +4,17 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | ZacroPro - 28/03/2022 |
+
 | Nombre | Administrar venta de apartamentos |
 | Descripción | Registrar la venta de un apartamento con los datos de nombre y numero de identificación del comprador, saldo y valor pagado ($150, $180, $200 ) |
-| Datos entrada| nombreCompleto, noIdentificación , saldo , valorPagado |
+| Datos entrada| Nombre Completo, No Identificación , saldo , Valor Pagado |
 | Datos salida| N/A |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![image](https://user-images.githubusercontent.com/101824564/161652870-5844dd58-d4a8-4b14-836a-a67abc03e8b2.png)|
+| Autor | Grimaldo - 28/03/2022 |
 
 ## Flujo
 
