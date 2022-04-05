@@ -8,7 +8,7 @@
 | Nombre | Administrar venta de apartamentos |
 | Descripción | Registrar la venta de un apartamento con los datos de nombre y numero de identificación del comprador, saldo y valor pagado ($150, $180, $200 ) |
 | Datos entrada| Nombre Completo, No Identificación , saldo , Valor Pagado |
-| Datos salida| N/A |
+| Datos salida| "Usuario Registrado" |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
