@@ -1,3 +1,3 @@
 | Código| Nombre corto | Prioridad | 
 |-------------------------|---------------|-------------------------|
-| [ZP01](ZP01-crear-cita) | Venta.   | Alta | 
+| [ZP01](ZP01-crear-cita) | Registrar | Alta | 
