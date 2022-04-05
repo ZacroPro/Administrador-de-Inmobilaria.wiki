@@ -14,6 +14,7 @@
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
 | Mockup| ![image](https://user-images.githubusercontent.com/101824564/161652870-5844dd58-d4a8-4b14-836a-a67abc03e8b2.png)|
+| Autor | Grimaldo - 28/03/2022 |
 
 
 ## Flujo
