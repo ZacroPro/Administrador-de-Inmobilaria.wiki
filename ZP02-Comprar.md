@@ -6,8 +6,8 @@
 | -----| ---- |
 | Autor | Grimaldo - 28/03/2022 |
 | Nombre | Administrar venta de apartamentos |
-| Descripción |Selecciona el tipo  de apartamento y ingresa el valor a pagar para finalizar realizando la compra usando  valor a pagar, apartamento , saldo , Apartamento , cliente |
-| Datos entrada| valor a pagar, apartamento , saldo , Apartamento , cliente |
+| Descripción |Selecciona el tipo  de apartamento y ingresa el valor a pagar para finalizar realizando la compra usando  valor a pagar, apartamento  , Apartamento , cliente |
+| Datos entrada| valor a pagar, apartamento , Apartamento , cliente |
 | Datos salida| " Venta exitosa " |
 | Actor | usuario |
 | Requerimiento  base  | RQ01|
