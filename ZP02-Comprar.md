@@ -23,7 +23,7 @@
 | -----| ---- |
 | 1. Registrar los datos entrada |  |
 | 2. Hacer click sobre botón "Guardar"| 3. Validar que los datos no estén vacíos  |
-| | 4. Validar que el valor a pagar este concorde con algún tipo de Apto. |
+| | 4. Validar que el valor a pagar este concorde con  tipo de Apto (Pequeño, Mediano , Grande). |
 | | 5. Validar que la compra este registrada |
 | | 6. Validar que hay un Apto en uso y no se debe de poder vender |
 | | 7. Generar el mensaje de compra exitosa. |
