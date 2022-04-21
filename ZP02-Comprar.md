@@ -13,7 +13,7 @@
 | Requerimiento  base  | RQ01|
 | Precondiciones  | N/A|
 | Postcondiciones | N/A |
-| Mockup| ![image](https://user-images.githubusercontent.com/101824564/161652870-5844dd58-d4a8-4b14-836a-a67abc03e8b2.png)|
+| Mockup| !![image](https://user-images.githubusercontent.com/101824564/164402434-5f8f0994-4035-41c4-a47f-0e36c0af6d00.png)|
 | Autor | Grimaldo - 28/03/2022 |
 
 
