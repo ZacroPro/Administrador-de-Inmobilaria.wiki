@@ -6,7 +6,7 @@
 | -----| ---- |
 | Autor | Grimaldo - 28/03/2022 |
 | Nombre | Administrar venta de apartamentos |
-| Descripción |Se llenan los datos por el usuario ,Selecciona el tipo  de apartamento y ingresa el valor a pagar para finalizar realizando la compra usando  valor a pagar , Apartamento , cliente |
+| Descripción |Se llenan los datos por el usuario ,Selecciona el tipo  de apartamento , ingresa el valor , verifica que los datos no sean nulos y se guarda el los datos del registro  usando  valor a pagar , Apartamento , cliente |
 | Datos entrada| valor a pagar , Apartamento , cliente |
 | Datos salida| " Venta exitosa " |
 | Actor | usuario |
