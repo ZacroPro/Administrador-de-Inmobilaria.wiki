@@ -2,3 +2,4 @@
 |-------------------------|---------------|-------------------------|
 | [ZP01](ZP01-Guardar) | Guardar Usuario. | Alta | 
 | [ZP02](ZP02-Comprar) | Comprar Apto. | Alta | 
+| [ZP02](ZP02-Modificar) | Modificar saldo. | Alta | 
